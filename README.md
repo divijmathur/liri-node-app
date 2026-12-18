@@ -55,5 +55,6 @@ Example 4: Run the do-what-it-says command
 ``` node liri.js do-what-it-says```
 Output: The system will read the text in the random.txt file, and perform the comman listed in the random.txt file.
 
+## Local configuration
 
-
+Run npm ci. Copy .env.example to .env and fill in only the credentials you need. Keep .env out of Git. Replace any previously published keys at the provider.

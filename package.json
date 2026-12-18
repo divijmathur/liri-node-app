@@ -4,7 +4,7 @@
   "description": "",
   "main": "liri.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check liri.js"
   },
   "repository": {
     "type": "git",
@@ -18,10 +18,8 @@
   },
   "homepage": "https://github.com/divijmathur/liri-node-app#readme",
   "dependencies": {
-    "axios": "^0.19.0",
-    "dotenv": "^8.1.0",
-    "moment": "^2.24.0",
-    "node-spotify-api": "^1.1.1",
-    "request": "^2.88.0"
+    "axios": "^1.22.0",
+    "dotenv": "^16.6.1",
+    "moment": "^2.30.1"
   }
 }
